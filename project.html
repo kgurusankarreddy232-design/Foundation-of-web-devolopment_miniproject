@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthHub | Hospital Information</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="intro" id="intro">
+  <div class="pulse">✚</div>
+  <h2>HealthHub</h2>
+  <p>CARE • CONNECT • DISCOVER</p>
+</div>
+
+<header>
+  <a class="logo" href="#home">✚ Health<span>Hub</span></a>
+  <button class="menu" id="menu">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#services">Departments</a>
+    <a href="#steps">How it works</a>
+    <a href="#doctors">Doctors</a>
+    <a href="#faq">FAQs</a>
+    <a class="nav-btn" href="#contact">Get Started ↗</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero section-wrap" id="home">
+  <div class="hero-text">
+    <span class="eyebrow">● YOUR HEALTH, OUR PRIORITY</span>
+    <h1>Your Health,<br><em>Perfectly Organized.</em></h1>
+    <p>Find hospital departments, explore services, meet our specialists and get the information you need — all in one simple place.</p>
+    <a class="btn" href="#services">Explore Departments →</a>
+    <a class="simple-link" href="#steps">See how it works ↗</a>
+    <div class="rating">
+      <strong>★★★★★</strong>
+      <span><b>4.8/5</b><small>Demo project rating</small></span>
+      <span><b>One simple hub</b><small>Hospital information</small></span>
+    </div>
+  </div>
+
+  <div class="hero-art">
+    <div class="glow"></div>
+    <div class="phone">
+      <div class="notch"></div>
+      <b class="phone-logo">✚ HealthHub</b>
+      <small>Good morning,</small>
+      <h3>How can we help?</h3>
+      <div class="phone-search">⌕ Search services</div>
+      <div class="phone-card">✚ &nbsp; Find a department <small>Explore our services</small></div>
+      <div class="phone-card">◷ &nbsp; Appointments <small>Plan your visit</small></div>
+      <div class="phone-card">☻ &nbsp; Specialist care <small>Meet our doctors</small></div>
+      <div class="phone-bottom">⌂　　 ▦　　 ♡　　 ☻</div>
+    </div>
+    <div class="float-card float-one">✓ &nbsp; Care made simple</div>
+    <div class="float-card float-two">▦ &nbsp; Plan your visit</div>
+    <div class="art-caption">A clearer way to navigate healthcare.</div>
+  </div>
+</section>
+
+<section class="trust">
+  <div><b>01</b> Easy navigation</div>
+  <div><b>02</b> Department directory</div>
+  <div><b>03</b> Specialist profiles</div>
+  <div><b>04</b> Quick enquiries</div>
+</section>
+
+<section class="section section-wrap" id="services">
+  <div class="section-title">
+    <div>
+      <span class="eyebrow">EXPLORE OUR SERVICES</span>
+      <h2>Care for every<br><em>stage of life.</em></h2>
+    </div>
+    <p>Browse our hospital departments and explore the services available in each specialty.</p>
+  </div>
+
+  <input class="search" id="search" type="search" placeholder="⌕  Search departments...">
+
+  <div class="department-grid" id="departments">
+    <article class="department" data-name="cardiology heart cardiac">
+      <div class="dept-icon">♡</div><span>01</span>
+      <h3>Cardiology</h3>
+      <p>Information about heart-health services and cardiac consultations.</p>
+      <button class="explore" data-title="Cardiology">Explore department ↗</button>
+    </article>
+
+    <article class="department" data-name="neurology brain nerves">
+      <div class="dept-icon purple">⌁</div><span>02</span>
+      <h3>Neurology</h3>
+      <p>Learn about services related to the brain and nervous system.</p>
+      <button class="explore" data-title="Neurology">Explore department ↗</button>
+    </article>
+
+    <article class="department" data-name="orthopaedics bones joints">
+      <div class="dept-icon orange">✣</div><span>03</span>
+      <h3>Orthopaedics</h3>
+      <p>Department information for bone, joint and mobility care.</p>
+      <button class="explore" data-title="Orthopaedics">Explore department ↗</button>
+    </article>
+
+    <article class="department" data-name="paediatrics children child">
+      <div class="dept-icon blue">✿</div><span>04</span>
+      <h3>Paediatrics</h3>
+      <p>Explore the hospital's child-healthcare department.</p>
+      <button class="explore" data-title="Paediatrics">Explore department ↗</button>
+    </article>
+
+    <article class="department" data-name="dermatology skin">
+      <div class="dept-icon orange">✧</div><span>05</span>
+      <h3>Dermatology</h3>
+      <p>Find information about skin-care consultations and services.</p>
+      <button class="explore" data-title="Dermatology">Explore department ↗</button>
+    </article>
+
+    <article class="department" data-name="general medicine physician">
+      <div class="dept-icon purple">✚</div><span>06</span>
+      <h3>General Medicine</h3>
+      <p>General consultation and primary-care department information.</p>
+      <button class="explore" data-title="General Medicine">Explore department ↗</button>
+    </article>
+  </div>
+  <p id="noResults" hidden>No matching departments found.</p>
+</section>
+
+<section class="feature">
+  <div class="section-wrap feature-grid">
+    <div>
+      <span class="eyebrow light">YOUR VISIT, MADE EASIER</span>
+      <h2>Everything you need.<br><em>Nothing you don't.</em></h2>
+      <p>HealthHub brings essential hospital information together in one clean and organized experience.</p>
+      <div class="feature-point">✓ &nbsp; Department directory</div>
+      <div class="feature-point">✓ &nbsp; Visiting information</div>
+      <div class="feature-point">✓ &nbsp; Quick enquiry system</div>
+    </div>
+
+    <div class="dashboard">
+      <b>✚ HealthHub</b>
+      <span class="portal">● INFORMATION PORTAL</span>
+      <h3>Welcome to<br>better organized care.</h3>
+      <div class="dash-grid">
+        <div>✚<b>Departments</b><small>Explore specialties</small></div>
+        <div>◷<b>Visiting hours</b><small id="dashStatus">Check status</small></div>
+        <div>☻<b>Specialists</b><small>Meet our team</small></div>
+        <div>✉<b>Enquiries</b><small>Contact the desk</small></div>
+      </div>
+      <small>YOUR INFORMATION, IN ONE PLACE</small>
+    </div>
+  </div>
+</section>
+
+<section class="section section-wrap" id="steps">
+  <div class="center-heading">
+    <span class="eyebrow">A SIMPLE JOURNEY</span>
+    <h2>Your visit, in <em>3 easy steps.</em></h2>
+    <p>Find information and plan your hospital visit.</p>
+  </div>
+  <div class="steps-grid">
+    <article><strong>01</strong><div class="step-icon">⌕</div><h3>Explore</h3><p>Search for a department or browse available services.</p></article>
+    <article><strong>02</strong><div class="step-icon">▦</div><h3>Get Details</h3><p>Review department descriptions and specialist profiles.</p></article>
+    <article><strong>03</strong><div class="step-icon">↗</div><h3>Connect</h3><p>Send an enquiry and plan your next step.</p></article>
+  </div>
+</section>
+
+<section class="section doctors-section" id="doctors">
+  <div class="section-wrap">
+    <div class="section-title">
+      <div><span class="eyebrow">MEET THE TEAM</span><h2>Our featured<br><em>specialists.</em></h2></div>
+      <p>Sample doctor profiles for this academic project. Replace with verified hospital staff information.</p>
+    </div>
+    <div class="doctor-grid">
+      <article class="doctor"><div class="doctor-photo photo1">OB</div><div class="doctor-info"><small>CARDIOLOGY</small><h3>Dr. Olivia Bennett</h3><p>Heart-care specialist</p></div></article>
+      <article class="doctor"><div class="doctor-photo photo2">AP</div><div class="doctor-info"><small>NEUROLOGY</small><h3>Dr. Arturo Perkins</h3><p>Neurology specialist</p></div></article>
+      <article class="doctor"><div class="doctor-photo photo3">EC</div><div class="doctor-info"><small>PAEDIATRICS</small><h3>Dr. Emily Chen</h3><p>Child-health specialist</p></div></article>
+      <article class="doctor"><div class="doctor-photo photo4">JC</div><div class="doctor-info"><small>ORTHOPAEDICS</small><h3>Dr. James Carter</h3><p>Bone and joint specialist</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-wrap">
+  <div class="center-heading">
+    <span class="eyebrow">KIND WORDS</span>
+    <h2>Stories that inspire<br><em>confidence.</em></h2>
+    <p>Illustrative testimonials for the project demonstration.</p>
+  </div>
+  <div class="testimonial-grid">
+    <article class="testimonial"><b>★★★★★</b><p>“The department information was easy to find and the layout felt clear.”</p><strong>Riya S.</strong><small>Website visitor</small></article>
+    <article class="testimonial featured"><b>★★★★★</b><p>“The visiting-hours section helped me understand when to plan a visit.”</p><strong>Arun K.</strong><small>Website visitor</small></article>
+    <article class="testimonial"><b>★★★★★</b><p>“I could browse the information comfortably on my phone.”</p><strong>Priya M.</strong><small>Website visitor</small></article>
+  </div>
+</section>
+
+<section class="faq-section section" id="faq">
+  <div class="section-wrap faq-grid">
+    <div>
+      <span class="eyebrow">NEED A LITTLE HELP?</span>
+      <h2>Frequently asked<br><em>questions.</em></h2>
+      <p>Quick answers about using HealthHub.</p>
+      <div class="faq-tabs">
+        <button class="faq-tab active" data-category="general">General questions</button>
+        <button class="faq-tab" data-category="visits">Visiting information</button>
+        <button class="faq-tab" data-category="website">Website support</button>
+      </div>
+    </div>
+
+    <div class="faq-list">
+      <article class="faq-item" data-category="general"><button class="question">What information can I find here? <span>＋</span></button><p>You can browse hospital departments, sample specialist profiles, visiting information and contact details.</p></article>
+      <article class="faq-item" data-category="general"><button class="question">Can I search for a department? <span>＋</span></button><p>Yes. Use the department search field to filter cards by name or keyword.</p></article>
+      <article class="faq-item" data-category="visits"><button class="question">How do I check visiting hours? <span>＋</span></button><p>Use the visiting-hours panel below. The displayed schedule is a sample for this project.</p></article>
+      <article class="faq-item" data-category="visits"><button class="question">Does the status update automatically? <span>＋</span></button><p>Yes. JavaScript compares your device time with the sample visiting schedule.</p></article>
+      <article class="faq-item" data-category="website"><button class="question">Does the website work on mobile? <span>＋</span></button><p>Yes. The layout adapts to desktop, tablet and mobile screens.</p></article>
+      <article class="faq-item" data-category="website"><button class="question">Can I submit an enquiry? <span>＋</span></button><p>Yes. The demo validates the form and displays a confirmation message. It does not send data to a server.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-wrap contact-grid" id="contact">
+  <div class="visit-card">
+    <span class="eyebrow light">PLAN YOUR VISIT</span>
+    <h2>Know before<br><em>you go.</em></h2>
+    <p>Sample general visiting schedule.</p>
+    <div class="hours"><span>Monday – Saturday</span><b>9 AM – 6 PM</b></div>
+    <div class="hours"><span>Sunday</span><b>10 AM – 1 PM</b></div>
+    <div class="status" id="status">Checking status...</div>
+    <small>Demo schedule only. Confirm actual timings with the hospital.</small>
+  </div>
+
+  <div class="contact-card">
+    <span class="eyebrow">WE'RE HERE TO HELP</span>
+    <h2>Send us an <em>enquiry.</em></h2>
+    <form id="enquiryForm">
+      <div class="form-grid">
+        <label>Full name<input id="name" type="text" placeholder="Enter your name"></label>
+        <label>Email address<input id="email" type="email" placeholder="you@example.com"></label>
+        <label>Phone number<input id="phone" type="tel" placeholder="10-digit mobile number"></label>
+        <label>Department<select id="department"><option value="">Choose department</option><option>Cardiology</option><option>Neurology</option><option>Orthopaedics</option><option>Paediatrics</option><option>Dermatology</option><option>General Medicine</option></select></label>
+        <label class="full">Your message<textarea id="message" rows="3" placeholder="How can we help?"></textarea></label>
+      </div>
+      <p id="formMessage"></p>
+      <button class="btn" type="submit">Submit enquiry ↗</button>
+    </form>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="section-wrap cta-grid">
+    <div>
+      <span class="eyebrow light">A BETTER WAY TO FIND CARE</span>
+      <h2>Find the right information.<br><em>Take the next step.</em></h2>
+      <p>Explore departments, check visiting hours and connect with the information desk.</p>
+      <a class="white-btn" href="#services">Explore HealthHub →</a>
+    </div>
+    <div class="cta-phone"><span>✚</span><h3>HealthHub</h3><p>Your health,<br>perfectly organized.</p></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="section-wrap footer-grid">
+    <div><a class="logo" href="#home">✚ Health<span>Hub</span></a><p>A student mini project demonstrating a hospital information website.</p></div>
+    <div><b>Explore</b><a href="#services">Departments</a><a href="#doctors">Specialists</a><a href="#steps">How it works</a></div>
+    <div><b>Help</b><a href="#faq">FAQs</a><a href="#contact">Enquiry</a></div>
+    <div><b>PROJECT 50</b><p>Kullappareddy Gurusankar Reddy</p><p>Roll No: 50 | 26TEU05R050</p><p>Guided by Ajay Sir</p></div>
+  </div>
+  <div class="copyright">© 2026 HealthHub | HTML • CSS • JavaScript</div>
+</footer>
+
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <button id="closeModal" class="close">×</button>
+    <span class="eyebrow">DEPARTMENT DETAILS</span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalText"></p>
+    <a class="btn" href="#contact" id="modalLink">Make an enquiry ↗</a>
+  </div>
+</div>
+
+<button id="topButton" class="top-button">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
